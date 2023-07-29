@@ -6,5 +6,5 @@
 [**项目页面**](https://github.com/Kamijouko/RimSpine2DFramework/tree/master)  
 [**项目维基**](https://github.com/Kamijouko/RimSpine2DFramework/wiki)  
 ***
-# 与我进行合作的Rimworld物种扩展模组Annelitrice3.0  
+# 合作的Rimworld物种扩展模组Annelitrice3.0  
 [**项目维基**](https://github.com/verniy709/Annelitrice-3.0/wiki)
